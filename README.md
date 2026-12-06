@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/pablosik), committed here 
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [Active Campaigns](./practice/sql/active-campaigns) | SQL | Easy | 2026-11-21 |
+| [Active Campaigns](./practice/sql/active-campaigns) | SQL | Hard | 2026-11-21 |
 
 <!-- datadriven:index:end -->
 
